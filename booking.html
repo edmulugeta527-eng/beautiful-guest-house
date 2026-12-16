@@ -12,13 +12,22 @@
     <header>
       <div class="logo">HAVEN HOUSE</div>
 
-      <nav>
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        ⋮
+      </button>
+
+      <nav class="main-nav" id="mainNav">
         <ul>
-          <a href="beatifull.html">Home</a>
-          <a href="bar.html">Indoor Bar</a>
-          <a href="rooms.html">Bedrooms</a>
-          <a href="garden.html">Garden Lounge</a>
-          <a href="booking.html" class="active">Booking</a>
+          <li><a href="beatifull.html">Home</a></li>
+          <li><a href="bar.html">Indoor Bar</a></li>
+          <li><a href="rooms.html">Bedrooms</a></li>
+          <li><a href="garden.html">Garden Lounge</a></li>
+          <li><a href="booking.html" class="active">Booking</a></li>
         </ul>
       </nav>
     </header>
@@ -82,7 +91,6 @@
               required
             />
           </div>
-
           <div class="form-row">
             <div class="form-group">
               <label for="checkin">Check-in Date</label>
@@ -188,5 +196,6 @@
         <p>© 2026 Haven House. All Rights Reserved.</p>
       </div>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
